@@ -1,6 +1,6 @@
 Integration of Allegorithmic's
 [Substance Automation ToolKit](https://support.allegorithmic.com/documentation/display/SAT/Automation+Toolkit+Home)
-into blender
+into [blender](https://www.blender.org)
 
 Requires pip install at blender python to install pysbs.
 `cd /Applications/Blender.app/Contents/Resources/2.79/python/bin`
