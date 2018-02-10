@@ -15,7 +15,7 @@ Current status:
  Blender UIs for sbsbaker
 
 TODO: 
-1. Contextual baking with abs baker
+1. Contextual baking with sbsbaker
 2. Re-patch substance painter outputs to Blender PBR cycles shader.
 3. Contextual creation of Substance Designer Files.
 4. Substance Lib in Blender GUI.
