@@ -5,8 +5,9 @@ into blender
 Requires pip install at blender python to install pysbs.
 `cd /Applications/Blender.app/Contents/Resources/2.79/python/bin`
 `wget https://bootstrap.pypa.io/get-pip.py`
+
 `.python3.5m get-pip.py`
-`.pip install "/Applications/Substance Automation Toolkit/Python API/Pysbs-2017.2.2.zip" --find-links "/Applications/Substance\ Automation\ Toolkit"`
+`.pip install "/Applications/Substance Automation Toolkit/Python API/Pysbs-2017.2.2.zip" --find-links "/Applications/Substance Automation Toolkit"`
 
 Current status: 
  Blender UIs for sbsbaker
