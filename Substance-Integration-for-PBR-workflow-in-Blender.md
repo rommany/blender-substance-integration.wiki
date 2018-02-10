@@ -15,8 +15,9 @@ Requires pip install at blender python to install pysbs.
 
 `./pip install "/Applications/Substance Automation Toolkit/Python API/Pysbs-2017.2.2.zip" --find-links "/Applications/Substance Automation Toolkit"`
 
-Current status: 
- Blender UIs for sbsbaker
+Current status:
+
+Blender UIs for sbsbaker, sbscooker, sbsrender
 
 TODO: 
 1. Contextual baking with [sbsbaker](https://support.allegorithmic.com/documentation/display/SAT/sbsbaker)
