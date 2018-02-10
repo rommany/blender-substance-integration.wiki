@@ -22,4 +22,5 @@ TODO:
 5. Assign substance contextually in blender.
 6. Bake substances and re-patch to cycle nodes.
 
+![](https://github.com/rommany/blender-substance-integration/blob/master/screenshots/Screen%20Shot%202018-02-10%20at%2020.04.18.png)
 
