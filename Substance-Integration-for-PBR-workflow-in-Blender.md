@@ -1,5 +1,7 @@
 ![](https://github.com/rommany/blender-substance-integration/blob/master/icons/substance_designer.png?raw=true)
 ![](https://github.com/rommany/blender-substance-integration/blob/master/icons/substance_painter.png?raw=true)
+![](https://github.com/rommany/blender-substance-integration/blob/master/icons/blender.png)
+
 Integration of Allegorithmic's
 [Substance Automation ToolKit](https://support.allegorithmic.com/documentation/display/SAT/Automation+Toolkit+Home)
 into [blender](https://www.blender.org)
