@@ -1,4 +1,4 @@
-Integration of
+Integration of Allegorithmic's
 [Substance Automation ToolKit](https://support.allegorithmic.com/documentation/display/SAT/Automation+Toolkit+Home)
 into blender
 
