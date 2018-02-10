@@ -21,3 +21,5 @@ TODO:
 4. Substance Lib in Blender GUI.
 5. Assign substance contextually in blender.
 6. Bake substances and re-patch to cycle nodes.
+
+
