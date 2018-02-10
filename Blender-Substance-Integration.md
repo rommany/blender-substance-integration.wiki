@@ -9,8 +9,8 @@ Current status:
 
 TODO: 
 1. Contextual baking with abs baker
-2. Repatch substance painter outputs to Blender PBR cycles shader.
+2. Re-patch substance painter outputs to Blender PBR cycles shader.
 3. Contextual creation of Substance Designer Files.
 4. Substance Lib in Blender GUI.
 5. Assign substance contextually in blender.
-6. Bake substances and rewatch to cycle nodes.
+6. Bake substances and re-patch to cycle nodes.
