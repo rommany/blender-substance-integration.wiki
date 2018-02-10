@@ -29,3 +29,5 @@ TODO:
 ![](https://github.com/rommany/blender-substance-integration/blob/master/screenshots/Screen%20Shot%202018-02-10%20at%2020.04.18.png)
 
 ![](https://github.com/rommany/blender-substance-integration/blob/master/screenshots/Screen%20Shot%202018-02-10%20at%2020.04.29.png)
+![](https://github.com/rommany/blender-substance-integration/blob/master/screenshots/Screen%20Shot%202018-02-10%20at%2021.47.26.png)
+![](https://github.com/rommany/blender-substance-integration/blob/master/screenshots/Screen%20Shot%202018-02-10%20at%2021.47.26.png)
